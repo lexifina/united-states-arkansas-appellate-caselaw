@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Arkansas
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Arkansas, United States, which global-law reads at `united-states/arkansas-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Arkansas, United States, which global-law reads at `united-states/arkansas/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Arkansas in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 9,195 decisions from 1979-10-31 to the end of the source (Ark. App., S.W.3d, Ark.).
